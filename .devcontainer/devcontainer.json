@@ -1,0 +1,26 @@
+{
+  "name": "Local Finance & AI App Env",
+  "image": "node:20",
+  "forwardPorts": [
+    3000,
+    5173
+  ],
+  "onCreateCommand": "apt-get update && export DEBIAN_FRONTEND=noninteractive && apt-get install -y python3 python3-pip python3-venv libnss3 libnspr4 libatk1.0-0 libatk-bridge2.0-0 libcups2 libdrm2 libxkbcommon0 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libasound2",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode",
+        "bradlc.vscode-tailwindcss",
+        "dsznajder.es7-react-js-snippets",
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ],
+      "settings": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode",
+        "editor.formatOnSave": true
+      }
+    }
+  }
+}
